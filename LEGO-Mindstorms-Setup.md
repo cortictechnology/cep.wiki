@@ -58,7 +58,7 @@ Then select **pair** from the popup menu, and click **accept**.
 
 <img src="https://github.com/cortictechnology/cait/blob/main/images/ev3dev-6.png" width="30%">
 
-Once paired, the device menu will have a set of new options—select **Network Connection**.
+Once paired, the device menu will have a set of new options. Select **Network Connection**.
 
 <img src="https://github.com/cortictechnology/cait/blob/main/images/ev3dev-7.png" width="30%">
 
